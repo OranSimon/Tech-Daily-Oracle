@@ -442,3 +442,6 @@
 {"run_date": "2026-12-04", "repo": "Infisical/infisical", "url": "https://github.com/Infisical/infisical", "verdict": "Watch", "stars_total": 31411}
 {"run_date": "2026-12-04", "repo": "ChromeDevTools/chrome-devtools-mcp", "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp", "verdict": "Watch", "stars_total": 60639}
 {"run_date": "2026-12-04", "repo": "bitcoin/bitcoin", "url": "https://github.com/bitcoin/bitcoin", "verdict": "Track", "stars_total": 91054}
+{"run_date": "2026-12-05", "repo": "ChromeDevTools/chrome-devtools-mcp", "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp", "verdict": "Watch", "stars_total": 61007}
+{"run_date": "2026-12-05", "repo": "ggml-org/llama.cpp", "url": "https://github.com/ggml-org/llama.cpp", "verdict": "Watch", "stars_total": 137656}
+{"run_date": "2026-12-05", "repo": "unslothai/unsloth", "url": "https://github.com/unslothai/unsloth", "verdict": "Watch", "stars_total": 81241}
