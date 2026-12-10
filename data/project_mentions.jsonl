@@ -454,3 +454,6 @@
 {"run_date": "2026-12-08", "repo": "ChromeDevTools/chrome-devtools-mcp", "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp", "verdict": "Watch", "stars_total": 62363}
 {"run_date": "2026-12-08", "repo": "grafana/loki", "url": "https://github.com/grafana/loki", "verdict": "Watch", "stars_total": 29567}
 {"run_date": "2026-12-08", "repo": "unslothai/unsloth", "url": "https://github.com/unslothai/unsloth", "verdict": "Watch", "stars_total": 82599}
+{"run_date": "2026-12-09", "repo": "unslothai/unsloth", "url": "https://github.com/unslothai/unsloth", "verdict": "Watch", "stars_total": 83044}
+{"run_date": "2026-12-09", "repo": "elastic/elasticsearch", "url": "https://github.com/elastic/elasticsearch", "verdict": "Watch", "stars_total": 79305}
+{"run_date": "2026-12-09", "repo": "langbot-app/LangBot", "url": "https://github.com/langbot-app/LangBot", "verdict": "Watch", "stars_total": 20994}
