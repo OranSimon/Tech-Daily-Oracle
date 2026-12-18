@@ -478,3 +478,6 @@
 {"run_date": "2026-12-16", "repo": "aquasecurity/trivy", "url": "https://github.com/aquasecurity/trivy", "verdict": "Watch", "stars_total": 40499}
 {"run_date": "2026-12-16", "repo": "heygen-com/hyperframes", "url": "https://github.com/heygen-com/hyperframes", "verdict": "Watch", "stars_total": 108635}
 {"run_date": "2026-12-16", "repo": "gofiber/fiber", "url": "https://github.com/gofiber/fiber", "verdict": "Track", "stars_total": 40697}
+{"run_date": "2026-12-17", "repo": "aquasecurity/trivy", "url": "https://github.com/aquasecurity/trivy", "verdict": "Watch", "stars_total": 40801}
+{"run_date": "2026-12-17", "repo": "commaai/openpilot", "url": "https://github.com/commaai/openpilot", "verdict": "Watch", "stars_total": 65305}
+{"run_date": "2026-12-17", "repo": "gofiber/fiber", "url": "https://github.com/gofiber/fiber", "verdict": "Watch", "stars_total": 40967}
