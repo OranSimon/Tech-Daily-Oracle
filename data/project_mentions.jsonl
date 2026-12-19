@@ -484,3 +484,6 @@
 {"run_date": "2026-12-18", "repo": "aquasecurity/trivy", "url": "https://github.com/aquasecurity/trivy", "verdict": "Watch", "stars_total": 41093}
 {"run_date": "2026-12-18", "repo": "commaai/openpilot", "url": "https://github.com/commaai/openpilot", "verdict": "Watch", "stars_total": 65832}
 {"run_date": "2026-12-18", "repo": "obra/superpowers", "url": "https://github.com/obra/superpowers", "verdict": "Watch", "stars_total": 340426}
+{"run_date": "2026-12-19", "repo": "commaai/openpilot", "url": "https://github.com/commaai/openpilot", "verdict": "Watch", "stars_total": 66192}
+{"run_date": "2026-12-19", "repo": "antirez/ds4", "url": "https://github.com/antirez/ds4", "verdict": "Watch", "stars_total": 24851}
+{"run_date": "2026-12-19", "repo": "immich-app/immich", "url": "https://github.com/immich-app/immich", "verdict": "Watch", "stars_total": 122298}
