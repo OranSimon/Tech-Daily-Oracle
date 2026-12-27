@@ -496,3 +496,6 @@
 {"run_date": "2026-12-22", "repo": "deepseek-ai/3FS", "url": "https://github.com/deepseek-ai/3FS", "verdict": "Watch", "stars_total": 12134}
 {"run_date": "2026-12-22", "repo": "NVIDIA/garak", "url": "https://github.com/NVIDIA/garak", "verdict": "Watch", "stars_total": 12525}
 {"run_date": "2026-12-22", "repo": "NVIDIA/NOCA", "url": "https://github.com/NVIDIA/NOCA", "verdict": "Watch", "stars_total": 8780}
+{"run_date": "2026-12-26", "repo": "opendatalab/MinerU", "url": "https://github.com/opendatalab/MinerU", "verdict": "Watch", "stars_total": 86305}
+{"run_date": "2026-12-26", "repo": "anthropics/claude-code-action", "url": "https://github.com/anthropics/claude-code-action", "verdict": "Watch", "stars_total": 11014}
+{"run_date": "2026-12-26", "repo": "future-agi/future-agi", "url": "https://github.com/future-agi/future-agi", "verdict": "Watch", "stars_total": 6474}
